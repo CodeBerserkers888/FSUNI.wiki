@@ -17,7 +17,7 @@ The FreeStylers Esport Universum platform will offer tournaments and leagues in 
 
 ## About FreeStylers Esport
 
-FreeStylers Esport is a professional esports team from Norway that has been operating since 1999. The team has achieved success in various esports tournaments and leagues, including Intel Extreme Masters, DreamHack, Copenhagen Games, and many others. FreeStylers Esport mainly focuses on CS:GO and is considered one of the best teams in the game in Norway and Europe.
+FreeStylers Esport is a professional esports team from Norway that has been operating since 1999. The team has achieved success in various esports tournaments and league. FreeStylers Esport mainly focuses on CS:GO and is considered one of the best teams in the game in Norway and Europe.
 
 # History
 
