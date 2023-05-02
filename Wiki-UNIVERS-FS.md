@@ -1,4 +1,13 @@
-### FreeStylers Esport Universum Wiki
+<html>
+  <body>
+    <div align="center">
+      <img src="https://drive.google.com/uc?id=152rz4oQesWFcPHbJHCMUlAueJFb4zM1d" alt="Logo" width="180" height="180">
+      <img src="https://drive.google.com/uc?id=1FeV-GVvLnizDCk2foq6h-jDbJwHbrj4q" alt="Logo" width="180" height="180">
+    </div>
+  </body>
+</html>
+
+### **FreeStylers Esport Universum Wiki**
 
 ## About the project
 
